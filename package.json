@@ -1,0 +1,28 @@
+{
+  "name": "buddhist-website-v2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "fumadocs-mdx build && next build",
+    "postbuild": "fumadocs-mdx mdx-themes"
+  },
+  "dependencies": {
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "fumadocs-core": "^15.0.0",
+    "fumadocs-ui": "^15.0.0",
+    "fumadocs-mdx": "^11.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0"
+  }
+}
